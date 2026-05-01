@@ -88,7 +88,7 @@ function App() {
       <header className="topbar">
         <div>
           <p className="eyebrow">Independent news and information</p>
-          <h1>Signal Desk</h1>
+          <h1>SAM2026</h1>
         </div>
         <nav className="topnav" aria-label="Primary">
           <a href="#top-story">Top Story</a>
@@ -199,7 +199,7 @@ function App() {
       </main>
 
       <footer className="footer">
-        <p>Signal Desk</p>
+        <p>SAM2026</p>
         <p>Static React news site template for information-led publishing.</p>
       </footer>
     </div>

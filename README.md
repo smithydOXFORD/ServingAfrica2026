@@ -1,4 +1,4 @@
-# Signal Desk
+# SAM2026
 
 Simple static news and information website built with React 18, plain JavaScript, and CSS.
 
